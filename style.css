@@ -32,7 +32,7 @@ header a{
 header img{
     height: 13.13px;
     position: absolute;
-    right: 100px;
+    right: 80px;
 }
 
 nav{
@@ -48,6 +48,16 @@ nav h1{
   font-family: "Poppins", sans-serif;
   font-weight: bolder;
   font-size: 35px;
+}
+
+nav h1 img{
+    animation: ease1 5s;
+}
+
+@keyframes ease1 {
+    0% {
+        transform: translateY(-500%);
+    }
 }
 
 nav select{
@@ -83,6 +93,18 @@ nav a img{
     position: relative;
     left: 30px;
 }
+
+#firstcart{
+    animation: chalo 3s;
+}
+
+@keyframes chalo {
+    0% {
+transform: translate(-100%);
+    }
+}
+
+
 
 .hero-sec{
     display: flex;
@@ -147,14 +169,43 @@ background-repeat: no-repeat;
     top: 260px;
 }
 
+.bs2{
+    animation: rotate infinite 3s linear;
+}
+
+@keyframes rotate {
+    0% {
+        transform: rotate(360deg);
+    }
+}
+
 .brands{
     width: 100%;
     height: 125px;
     background-color: black;
+    margin-bottom: 80px;
+}
+
+.brimg{
     display: flex;
     justify-content: space-around;
     align-items: center;
-    margin-bottom: 80px;
+    padding-top: 45px ;
+}
+
+.brimg{
+    animation: move 6s linear infinite;
+    overflow: hidden;
+}
+
+@keyframes move {
+0% {
+    transform: translateX(-100%);
+
+}
+100% {
+    transform: translateX(100%);
+} 
 }
 
 .brands img{
@@ -296,6 +347,7 @@ hr{
     height: 340px;
     margin: auto;
     display: flex;
+    justify-content: center;
     column-gap: 20px;
 }
 
@@ -386,39 +438,775 @@ footer{
     width: 100%;
     height: 600px;
     background-color: #f0f0f0;
+    cursor: pointer;
 }
 
 .footcont{
-    width: 90%;
-    height: 470px;
-    border: 2px solid black;
+    width: 100%;
+    height: 200px;
+    font-family: poppins;
+}
+
+.footcont p{
+font-size: 12px;
+margin: 25px 0px;
+}
+
+.footboss{
     margin: auto;
     position: relative;
-    bottom: 80px;
+    bottom: 50px;
     display: grid;
-    flex-direction: row;
-    justify-content: space-between;
-    grid-template-columns: 290px ;
-
+    justify-content: center;
+    grid-template-columns: 248px 100px 200px 200px 200px 200px 70px ;
+    grid-template-rows: 100px 100px 50px 0px 50px 50px  ;
 }
 
-.flp{
-    border: 2px solid black;
-
-}
-
-.flp p{
+.about{
+    grid-column: 3/4;
     font-family: poppins;
-    font-size: 14px;
+    height: 200px;
 }
 
-.link{
+.about h1{
+    font-size: 20px;
+}
+
+.about ul{
+    line-height: 40px;
+    list-style: none;
+    
+}
+.about2{
+    font-family: poppins;
+    height: 200px;
+}
+
+.about2 h1{
+    font-size: 20px;
+}
+
+.about2 ul{
+    line-height: 40px;
+    list-style: none;
+}
+.about3{
+    font-family: poppins;
+    height: 200px;
+}
+
+.about3 h1{
+    font-size: 20px;
+}
+
+.about3 ul{
+    line-height: 40px;
+    list-style: none;
+}
+.about4{
+    font-family: poppins;
+    height: 200px;
+}
+
+.about4 h1{
+    font-size: 20px;
+}
+
+.about4 ul{
+    line-height: 40px;
+    list-style: none;
+}
+
+.sadhr{
+    width: 100%;
+    grid-row: 4/5;
+    grid-column: 1/8;
+}
+
+.copy{
+    grid-row: 6;
+    width: 300px;
+    font-family: poppins;
+    font-size: 12px;
+}
+
+.bank{
+    grid-row: 6;
+    grid-column: 6/7;
+    position: relative;
+    right: 90px;
+}
+
+.tshero1{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+.tshero1 pre{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 100;
+font-size: 13px;
+}
+
+#t-shirthr{
+    width: 90%;
+    margin-bottom: 25px;
+}
+
+.ts-hero{
+    display: flex;
+    width: 90%;
+    height: 60vh;
+    margin: auto;
+}
+
+.tsimgpar{
+    width: 40%;
+    height: 60vh;
+    display: flex;
+}
+
+.tsimgmain{
+    width: 100%;
+}
+
+.tsimg123{
+    width: 25%;
+    height: 60vh;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.tsimg123 img{
+    width: 90%;
+    
+}
+
+.ts-content{
+    width: 60%;
+    height: 60vh;
+    position: relative;
+    bottom: 10px;
+}
+
+.ts-content h1{
+    font-family: poppins;
+    font-size: 50px;
+}
+
+.strikepar{
+    display: flex;
+    margin: 5px 0px;
+}
+
+.tspar{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    color: rgba(0, 0, 0, 0.459);
+}
+
+.ts-hr{
+margin: 10px 0px;
+margin-right: 40px;
+width: 700px;
+}
+
+.tscolorselect img{
+    width: 100px;
+}
+
+.tscolorselect{
+    margin-top: 10px;
+    
+}
+
+.tsse{
+    margin-top: 10px;
+
+}
+
+.tsse img{
+    width: 220px;
+}
+
+.tsspar{
+    display: flex;
+    gap: 10px;
+}
+
+.tss2 img{
+    width: 70px;
+
+}
+.tss3 img{
+    width: 180px;
+
+}
+
+.tsreview{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+
+.tsreview h3{
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+font-size: 16px;
+}
+
+.colorgrey{
+    color: grey;
+}
+
+.hrw30px1{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.hrw30px{
+    width: 30%;
+}
+
+.hrw30pxw{
+    width: 30%;
+}
+
+.hrw30px2{
+    width: 30%;
+}
+
+.tsallreview{
+    display: flex;
+    align-items: center;
+    width: 90%;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+.tsallreview h2{
+margin-right: 10px;
+}
+
+.tsreview22{
+    margin-top: 30px;
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.tsreviewcontainer{
+    width: 45%;
+    height: 40%;
+    border: 2px solid grey;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.tsreviewcontainer h2{
+    font-family: poppins;
+}
+
+.tsrflex{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.tsreviewcontainer p{
+    margin-top: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.tsreviewcontainer h4{
+    margin-top: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.lmr{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    margin-bottom: 70px;
+}
+
+.lmr button{
+    width: 230px;
+    height: 52px;
+    font-family: poppins;
+    background-color: white;
+    border-radius: 30px;
+    border: 2px solid gray;
+    cursor: pointer;
+}
+
+.lmr button:hover{
+    transition: 2s;
+    width: 220px;
+    height: 52px;
+    background-color: black;
+    color: white;
+    border: none;
+}
+
+.tsh1cen{
+    text-align: center;
+    font-family: poppins;
+    font-size: 48px;
+    margin-bottom: 40px;
+}
+
+.tsabout1{
+    grid-column: 3/4;
+}
+
+.tsabout1 h1{
+    font-size: 20px;
+    font-family: poppins;
+}
+
+.tsabout1 ul{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    list-style: none;
+    line-height: 40px;
+}
+.tsabout h1{
+    font-size: 20px;
+    font-family: poppins;
+}
+
+.tsabout ul{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    list-style: none;
+    line-height: 40px;
+}
+
+.tscopy{
+     grid-row: 6;
+    width: 300px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 12px;
+}
+
+.pfont{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.tsfootboss{
+    margin: auto;
+    position: relative;
+    bottom: 50px;
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 248px 100px 200px 200px 200px 200px 70px ;
+    grid-template-rows: 100px 100px 50px 0px 50px 50px  ;
+}
+
+.space{
+    margin-bottom: 200px;
+}
+
+
+
+.caspar{
+    display: flex;
+    width: 90%;
+    margin: auto;
+    margin-bottom: 200px;
+}
+
+.casleft{
+    width: 20%;
+    height: 1150px;
+    border: 1px solid rgba(128, 128, 128, 0.315);
+    border-radius: 15px;
+    padding: 15px;
+}
+
+.filter{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.filter h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.filhr{
+    width: 240px;
+    margin: 20px 0px;
+}
+
+.caslist{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+.caslist p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.caslist img{
+    width: 15px;
+    height: 15px;
+}
+
+.priceimg{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0px;
+}
+
+.aplfil{
+    width: 250px;
+    height: 45px;
+    background-color: black;
+    color: white;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+.aplfil:hover{
+background-color: transparent;
+border: 2px solid black;
+color: black;
+transition: 3s;
+}
+
+.aplcen{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.casright{
+    width: 80%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 0px 15px;
+}
+
+.cascon1{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cascon1 select{
+    border:none ;
+}
+
+.casflex2{
+    display: flex;
+}
+
+.casflex2 p{
+margin-right: 10px;
+}
+
+.casbrand{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.cashr{
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.casconbtn{
+    width: 110px;height: 36px;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    background-image: url(./images/leftarrow.png);
+    background-repeat: no-repeat;
+    background-position: left 15px center;
+    padding-left: 25px;
+    border-radius: 10px;
+    border:  1px solid darkgrey;
+}
+
+.casconbtn:hover{
+    box-shadow: 2px 3px 1px 3px black;
+    transition: 3s;
+}
+
+.casconbtns button{
+width: 40px;height: 40px;
+    border-radius: 10px;
+background-color: white;
+color: darkgrey;
+border: none;
+}
+
+.casconbtn2{
+    width: 86px;height: 36px;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    background-image: url(./images/rightarrow1.png);
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    padding-right: 25px;
+    border-radius: 10px;
+    border:  1px solid darkgrey;
+}
+
+.casconbtn2:hover{
+    box-shadow: 2px 3px 1px 3px black;
+    transition: 3s;
+}
+
+.headcart{
+    width: 90%;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+.headcart h1{
+font-family: poppins;
+font-size: 40px;
+
+}
+
+.cartpar{
+    width: 90%;
+    margin: auto;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    align-content: space-around;
+    margin-bottom: 200px;
+}
+
+.cartleft{
+    width: 700px;
+    height: 508px;
+    border: 1px solid grey;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+    border-radius: 20px;
+}
+
+.cartright{
+    width: 500px;
+    height: 458px;
+    border: 1px solid grey;
+    border-radius: 20px;
+}
+
+.cart-content{
+    width: 670px;
+    height: 124px;
+    display: grid;
+    grid-template-columns: 130px 400px 100px 18px 35px;
+    grid-template-rows: 30px 45px 50px;
+}
+
+.cartimg img{
+width: 124px;
+height: 124px;
+}
+
+.cartimg2 img{
+    width: 18px;
+height: 19.5px;
+}
+
+.cartimg2{
+    grid-column: 4;
+}
+
+.cartflex{
+    display: grid;
+    width: 527px;
+    justify-content: space-between;
+    padding: 0px 10px;
+    align-items: center;
+    grid-column: 2;
+}
+
+.cartflex h1{
+    font-size: 20px;
+    font-family: poppins;
+    
+}
+
+.cartflex img{
+    width:18px;
+    height: 19.5px;
+}
+
+.cartflex2{
+    grid-column: 2;
+    grid-row: 3/4;
+}
+
+.cartflex2 h2{
+    padding-top: 15px;
+    padding-left: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.cartsc{
+    padding: 0px 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    grid-column: 2/3;
+    grid-row: 2;
+}
+
+.cartsc span{
+color: gray;
+}
+
+.carmar{
+    margin-bottom: 3px;
+}
+
+
+.cartbtn1{
+    grid-column: 3;
+    grid-row: 3/4;
+}
+
+.cartbtn1 button{
+    border-radius: 30px;
+    width: 126px;
+ height: 44px;
+ border: none;
+ background-color: #F0F0F0;
+ cursor: pointer;
+}
+
+.carthr{
+    height: 0px;
+}
+
+.carthr hr{
+    width: 667px;
+}
+
+.carih2{
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+.carih2 h2{
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.cart-right-content{
+    margin: auto;
+    width: 457px;
+    height: 150px;
     display: flex;
     flex-direction: column;
-        border: 2px solid black;
-
+    justify-content: space-around;
+    margin-top: 10px;
 }
 
+.carico1{
+display: flex;
+justify-content: space-between;
+}
 
+.carico1 h3{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
 
+.colorred{
+    color: red;
+}
 
+.colorgrey{
+    color: darkgrey;
+}
+
+.cartrighthr hr{
+    width: 457px;
+}
+
+.carih3{
+    margin-left: 20px;
+    margin-top: 20px;
+    width: 457px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.carih3 h3,h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.darkgrey{
+    color: grey;
+}
+
+.caribtn{
+    margin-left: 20px;
+    margin-top: 20px;
+    width: 457px;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.cariinp1{
+    width: 280px;height: 48px;
+    border-radius: 30px;
+    border: none;
+    color: grey;
+    background-image: url(./images/addpromo.png);
+    background-repeat: no-repeat;
+    background-size: 24px;
+    background-position: left 10px center;
+}
+
+.caribtn1{
+    width: 119px;height: 48px;
+    border-radius: 30px;
+    border: none;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.caribtn1:hover{
+    border: 2px solid black;
+    color: black;
+    background-color: transparent;
+    transition: 3s;
+}
+
+.caribtn2{
+ margin-left: 20px;
+    margin-top: 20px;
+    border-radius: 30px;
+    width: 457px;
+    height: 60px;
+    background-color: black;
+    color: white;
+    border: none;
+    background-image: url(./images/rightarrow.png);
+    background-repeat: no-repeat;
+    background-position: right 150px center;
+    cursor: pointer;
+}
+
+.caribtn2:hover{
+    transition: 3s;
+    box-shadow: 2px 3px 2px 1px black;
+}
